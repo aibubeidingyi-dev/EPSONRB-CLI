@@ -1,0 +1,7 @@
+# 默认所有者：所有文件变更都必须由 P 审查
+*  @aibubeidingyi-dev
+
+# 如需按目录细化，可追加（最后一条匹配规则生效）：
+# /docs/      @aibubeidingyi-dev
+# /src/core/  @aibubeidingyi-dev
+# 不要把核心代码的所有者写成 @xljj，否则会破坏"编码者不能自审"的约束
